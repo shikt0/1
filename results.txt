@@ -1,0 +1,35 @@
+POWER QUALITY ANALYSIS REPORT
+
+====================================
+PHASE A
+RMS Voltage: 229.81 V
+Peak-to-Peak Voltage: 650.00 V
+DC Offset: -0.0000 V
+Max Voltage: 325.00 V
+Min Voltage: -325.00 V
+Clipping Detected: YES
+Within Tolerance: YES
+Status Flags: 1
+
+====================================
+PHASE B
+RMS Voltage: 229.81 V
+Peak-to-Peak Voltage: 649.86 V
+DC Offset: 0.0000 V
+Max Voltage: 324.93 V
+Min Voltage: -324.93 V
+Clipping Detected: YES
+Within Tolerance: YES
+Status Flags: 1
+
+====================================
+PHASE C
+RMS Voltage: 229.81 V
+Peak-to-Peak Voltage: 649.86 V
+DC Offset: -0.0000 V
+Max Voltage: 324.93 V
+Min Voltage: -324.93 V
+Clipping Detected: YES
+Within Tolerance: YES
+Status Flags: 1
+
